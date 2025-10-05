@@ -1,0 +1,9 @@
+ body { font-family: Arial, sans-serif; max-width: 600px; margin: 20px auto; }
+  .candidate { margin: 10px 0; }
+  button { padding: 5px 10px; }
+  #result { margin-top: 20px; }
+
+  /* Hide reset button from UI */
+  #resetBtn {
+    display: none;
+  }
